@@ -4,7 +4,7 @@ Daily scraper that collects and tracks IT VIE opportunities across multiple coun
 
 <!-- Date de mise à jour -->
 
-**Dernière mise à jour:** 28/11/2026
+**Dernière mise à jour:** 29/11/2026
 
 <!-- Title 🏆most Recent 🏆 -->
 
@@ -21,7 +21,7 @@ AKKODIS HIGH TECH SAS | AI & Data Transformation Project Officer (H/F) | BELGIUM
 
 <!-- Title CANADA -->
 
-## CANADA <span style='color:gray'>(10 offres)</span>
+## CANADA <span style='color:gray'>(8 offres)</span>
 
 <!-- Ici les offres pour le CANADA -->
 
@@ -35,8 +35,6 @@ CS GROUP - FRANCE | INGÉNIEUR ÉTUDE EN DÉVELOPPEMENT, VÉRIFICATION ET VALIDA
 ABMI GROUPE | Administrateur système niveau 3 (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/248059) | [f.paquet@abmi-groupe.com](f.paquet@abmi-groupe.com) | N/A
 CS GROUP - FRANCE | ISO 26262 Functional Safety Engineer (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/246571) | N/A | [Lien](https://smrtr.io/z8xHw)
 RATP DEVELOPPEMENT | Requirements Engineer (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/248363) | N/A | [Lien](https://careers.ratpdev.com/en/s/9dY6qd2x)
-ASTEK FRANCE | Expert technique IA / MLOps / Architectures Data & Cybersécurité (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/247713) | [anthony.gicquel@astek.net](anthony.gicquel@astek.net) | N/A
-ASTEK FRANCE | Développeur IA (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/247699) | [anthony.gicquel@astek.net](anthony.gicquel@astek.net) | N/A
 <!-- Fin des offres pour le CANADA -->
 
 <!-- Title BELGIUM -->
@@ -81,7 +79,7 @@ PONTICELLI FRERES | Cybersecurity Governance & Compliance Engineer (H/F) | [BF](
 
 <!-- Title UNITED STATES -->
 
-## UNITED STATES <span style='color:gray'>(12 offres)</span>
+## UNITED STATES <span style='color:gray'>(11 offres)</span>
 
 <!-- Ici les offres pour le UNITED STATES -->
 
@@ -98,7 +96,6 @@ BOUYGUES | Business Analyst Media, Telecom & Innovation (H/F) | [BF](https://mon
 NUMALLIANCE | Administrateur informatique adjoint (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/236021) | [recrutement@numalliance.com](recrutement@numalliance.com) | [Lien](VIE US IT)
 PLANISWARE | CONSULTANT(O) (M/F) (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/248069) | [plwhr@planisware.com](plwhr@planisware.com) | N/A
 AIRBUS | Fuselage Repair Workflow Manager (H/F) | [BF](https://mon-vie-via.businessfrance.fr/offres/247836) | N/A | [Lien](https://ag.wd3.myworkdayjobs.com/Airbus/job/Wichita-KS/VIE-2027--Airbus-Americas--Fuselage-Repair-Workflow-Manager_JR10425581)
-PLANISWARE | CONSULTANT(E) (M/F) (H/F) - Philadelphia, PA | [BF](https://mon-vie-via.businessfrance.fr/offres/246662) | [plwhr@planisware.com](plwhr@planisware.com) | N/A
 <!-- Fin des offres pour le UNITED STATES -->
 
 <!-- Title SWITZERLAND -->
